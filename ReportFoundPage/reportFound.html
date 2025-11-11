@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Found Page</title>
+    <link rel = "stylesheet" href="reportFound.css">
+      <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+</head>
+<body>
+    <div class="header_part">
+        <div class="header_inner_part">
+        <div class="header_left_container">
+        <a href="../HomePage/homePage.html">   
+      <i class="fa-solid fa-arrow-left"></i> 
+        </a>
+
+       <a href="../HomePage/homePage.html"> 
+        <span class="header_1st">Back to Home</span>
+    </a>
+
+    <img src="../Assets/reportfoundpage_img1.jpg" alt="">
+    <h2>Report Found Item</h2>
+    </div>
+
+    <div class="header_right-container">
+        <a href="">Search Items</a>
+        <a href="">Report Found</a>
+    </div>
+    </div>
+</div>
+
+
+    <div class="full_part">
+    <div class="middle_part">
+        <h1>Report Found Item</h1>
+        <p>Description</p>
+
+          
+       <form>
+         <label for="itemTitle">Item Title *</label>
+         <input type="text" id="itemTitle" name="itemTitle" placeholder="e.g. Black iPhone 14, Red Backpack" required />
+         
+        <label for="category">Category *</label>
+        <select name="category" id="category" required>
+        <option value="">Select a category</option>
+        <option value="electronics">Electronics</option>
+        <option value="clothing">Clothing</option>
+        <option value="accessories">Accessories</option>
+        <option value="others">Others</option>
+        </select>
+
+          
+  <label for="dateFound">Date Found *</label>
+  <input type="date" id="dateFound" name="dateFound" required />
+
+  <label for="contactInfo">Contact Information *</label>
+  <input type="email" id="contactInfo" name="contactInfo" placeholder="Email or phone number for the owner to contact you" required />
+
+  <label for="uploadImages">Upload Images (Optional)</label>
+  <div class="upload-area">
+    Click to upload or drag and drop<br />
+    PNG, JPG or JPEG (MAX. 5MB each, up to 3 images)
+  </div>
+  <input type="file" id="uploadImages" name="uploadImages" accept="image/png, image/jpeg" multiple />
+
+<h6>Adding photos helps the owner identify their item more easily. You can upload up to 3 images.</h6>
+
+  <button type="submit">Report Found Item</button>
+</form>
+     
+        <div class="tips">
+  <h3>Tips for Reporting Items</h3>
+  <ul>
+    <li>Be specific about the item's appearance and distinguishing features</li>
+    <li>Include the exact location where you found the item</li>
+    <li>Upload clear photos from multiple angles to help identification</li>
+    <li>Print and attach the generated QR code to the physical item</li>
+  </ul>
+</div>        
+         
+      
+
+        
+    </div>
+
+    </div>
+ 
+</body>
+</html>

@@ -1,0 +1,158 @@
+*{
+    padding:0;
+    margin:0;
+}
+
+.full_part{
+    height:100vh;
+    width:100%;
+    background-color:#1E3A8A;
+    display:flex;
+    justify-content: center;
+}
+
+.middle_part{
+    height:686px;
+    width:484px;
+  
+    margin-top:20px;
+    border-radius: 15px;
+    
+}
+
+.middle_first_part{
+     height:168px;
+     width:auto;
+     text-align: center;
+    color:white;
+}
+
+.middle_first_part h1{
+     margin-top:3px;
+    
+}
+.middle_first_part p{
+    margin-top:3px;
+}
+
+.logo_part{
+    height:auto;
+    width:auto;
+    
+}
+
+.logo img{
+    height:100px;
+    width:100px;
+    border-radius:100px;
+
+}
+
+
+
+.middle_form_part{
+    /* background-color:; */
+    height:390px;
+    border-radius: 15px;
+}
+
+form {
+      font-family: "Segoe UI", Arial, sans-serif;
+      width: 350px;
+      margin: 40px auto;
+      background-color: white;
+      border-radius: 10px;
+      height:340px;
+      padding:30px;
+      
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #222;
+    }
+
+    .email_input {
+      position: relative;
+      margin-bottom: 20px;
+      
+    }
+
+    .email_input i {
+      position: absolute;
+      /* left: 10px; */
+      top: 50%;
+      transform: translateY(-50%);
+      color: #7a7a7a;
+      font-size: 14px;
+    }
+
+    .email_input input {
+      width: 300px;
+      padding: 10px 12px 10px 35px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+      outline: none;
+      color: #333;
+      transition: all 0.3s ease;
+    }
+
+    .email_input input:focus {
+      border-color: #4A90E2;
+      box-shadow: 0 0 4px rgba(74, 144, 226, 0.4);
+    }
+
+    .password {
+      margin-top: 10px;
+    }
+
+      .signin-btn {
+      background: linear-gradient(90deg, #2563eb, #4f46e5);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 14px 28px;
+      font-size: 16px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+      width:350px;
+      margin-top:15px;
+    }
+
+    .signin-btn:hover {
+      background: linear-gradient(90deg, #1d4ed8, #4338ca);
+    }
+
+    /* Demo credentials box */
+    .demo-box {
+      background-color: #f0f6ff;
+      border-radius: 10px;
+      padding: 16px 20px;
+      width: 300px;
+      margin-top: 20px;
+    }
+
+    .demo-box h4 {
+      margin: 0 0 8px;
+      color: #1e3a8a;
+    }
+
+    .demo-box p {
+      margin: 4px 0;
+      color: #2563eb;
+      font-size: 14px;
+    }
+
+.last_p{
+    margin-top: 30px;
+    text-align: center;
+    color:white;
+}

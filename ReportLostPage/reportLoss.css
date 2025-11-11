@@ -1,0 +1,150 @@
+*{
+    padding:0;
+    margin:0;
+}
+
+
+
+.header_part{
+    height:50px;
+    width:auto;
+    padding:10px;
+    display:flex;
+    align-items:center;
+    box-shadow: 0 5px 15px -5px rgba(0, 0, 0, 0.5);
+    
+}
+
+.header_inner_part{
+    width:100%;
+    display:flex;
+    justify-content: space-between; 
+}
+
+
+.header_left_container{
+    height:40px;
+    width:auto;
+    /* background-color: aqua; */
+    margin-left:30px;
+    margin-top:8px;
+    display:flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.header_left_container a{
+    text-decoration: none;
+}
+
+.fa-solid fa-arrow-left{
+    height:20px;
+    width:40px;
+    border: 0;
+    text-decoration: none;
+}
+
+.header_1st{
+    margin-left:7px;
+}
+
+.header_left_container img{
+     height:40px;
+    width:40px;
+    margin-left:15px;
+}
+
+.header_left_container h2{
+    margin-left:16px;
+}
+
+
+.header_right_container{
+    height:30px;
+    width:200px;
+    margin-top:15px;
+    /* margin-right:100px; */
+    text-align: center; 
+   
+    
+   
+}
+.header_right_container a{
+    text-decoration: none;
+    margin-left:10px;
+}
+
+
+
+.full_part{
+    height:1315px;
+    width: 9990 px;
+    background-color:#C8D6E4;
+    padding:48px 24px;
+    display:flex;
+    justify-content:center ;
+    margin-top:1px;
+}
+
+
+.middle_part{
+    height:750px;
+    width:800px;
+    background-color: cadetblue;
+    padding:32px;
+    
+}
+
+.middle_part h1{
+    margin:0px 0px 8px;
+}
+
+.middle_part p{
+    font-size:20px;
+}
+
+
+form{
+    height:1050px;
+    width:800px;
+    background-color:aliceblue;
+    margin-top: 30px;
+    border-radius: 15px;
+      box-shadow: 0 0 5px #ccc;
+}
+
+  h3 {
+    font-family: Arial, sans-serif;
+    margin-bottom: 20px;
+  }
+
+  form {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* two columns */
+    gap: 20px;
+    width: 700px;
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+  }
+
+  label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    font-size: 14px;
+  }
+
+  input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cfd4da;
+    border-radius: 6px;
+    font-size: 14px;
+  }
+
+  input::placeholder {
+    color: #9ca3af;
+  }
